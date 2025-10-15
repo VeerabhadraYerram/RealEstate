@@ -11,5 +11,6 @@ based on user preferences like budget, distance, and amenities.
 
 ## Run
 ```bash
-python main.py         # Train model
-streamlit run app/app.py  # Launch web app
+python main.py                         # Train model
+python src/recommend_properties.py     # Prediction Model
+python -m src.visualize_results        # Create Visualisations
